@@ -1,0 +1,51 @@
+# Datasets (NEVER commit FracAtlas or any medical images)
+data/*
+!data/README.md
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Model checkpoints and artifacts
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+outputs/
+reports/
+artifacts/
+logs/
+mlruns/
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
