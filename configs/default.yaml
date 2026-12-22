@@ -48,11 +48,16 @@ preprocessing:
 
 model:
   architecture: efficientnet_b0
+  input_channels: 3
+  image_size: 224
+  num_classes: 1
   pretrained: true
   weights_enum: IMAGENET1K_V1
   dropout: 0.3
-  num_classes: 1
+  freeze_backbone: true
+  unfreeze_last_n_blocks: 3
   target_gradcam_layer: features.8
+  checkpoint_version: "1.0"
 
 training:
   seed: 42

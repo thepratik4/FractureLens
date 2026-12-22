@@ -6,14 +6,14 @@
 
 ## Status
 
-Currently completed **Phase 2: Dataset processing and preprocessing** (awaiting verification before Phase 3).
+Currently completed **Phase 4: Training integration with Google Colab**.
 
 | Phase | Scope | Status |
 | --- | --- | --- |
 | 1 | Repository setup and dataset inspection | Done |
 | 2 | Dataset processing and preprocessing | Done (unit-tested on synthetic fixtures; awaiting real FracAtlas run) |
-| 3 | EfficientNet-B0 implementation | Pending |
-| 4 | Training integration with Google Colab | Pending |
+| 3 | EfficientNet-B0 implementation | Done (verified in Python 3.11 `.venv`) |
+| 4 | Training integration with Google Colab | Done (`trainer.py` + `fracture_training_colab.ipynb`) |
 | 5 | Evaluation and threshold selection | Pending |
 | 6 | Grad-CAM explainability | Pending |
 | 7 | FastAPI inference service | Pending |
