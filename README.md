@@ -6,12 +6,12 @@
 
 ## Status
 
-Currently implementing **Phase 1: Repository setup and dataset inspection**.
+Currently completed **Phase 2: Dataset processing and preprocessing** (awaiting verification before Phase 3).
 
 | Phase | Scope | Status |
 | --- | --- | --- |
-| 1 | Repository setup and dataset inspection | In progress (awaiting local FracAtlas copy & verification) |
-| 2 | Dataset processing and preprocessing | Pending |
+| 1 | Repository setup and dataset inspection | Done |
+| 2 | Dataset processing and preprocessing | Done (unit-tested on synthetic fixtures; awaiting real FracAtlas run) |
 | 3 | EfficientNet-B0 implementation | Pending |
 | 4 | Training integration with Google Colab | Pending |
 | 5 | Evaluation and threshold selection | Pending |
